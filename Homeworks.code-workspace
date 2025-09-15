@@ -1,0 +1,15 @@
+{
+  "folders": [
+	{
+		"name": "Homeworks",
+		"path": ".."
+	},
+	{
+		"name": "product-preview-card-component-main",
+		"path": "../../../Downloads/Telegram Desktop/product-preview-card-component-main/product-preview-card-component-main"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Homeworks"
+  }
+}

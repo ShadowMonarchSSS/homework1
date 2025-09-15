@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  max-height: 80%;
+  background-color: hsl(30, 38%, 92%);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  max-height: -400px;
+}
+
+img {
+  display: flex;
+  justify-content: center;
+  width: 290px;
+  border-radius:10px;
+}
+.texts {
+padding-top:25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  background-color: white;
+  padding-bottom: 8px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.text {
+  width: 230px;
+  margin-top:20px;
+  margin-bottom:-10px;
+  font-size:15px;
+}
+
+.price {
+  display: flex;
+}
+button {
+  background-color: hsl(134, 34%, 12%);
+  color: white;
+  width: 190px;
+  border-radius: 10px;
+  margin-top:-30px;
+  padding:9px;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-bottom:10px ;
+  
+}
+h1 {
+  width: 180px;
+  margin: -20px;
+  margin-left: -1px;
+  font-size: xx-large;
+  font-family: "Fraunces", serif;
+  margin-right:45px;
+
+}
+
+h6 {
+    margin-right:170px;
+    margin-top:-10px;
+    font-family: "Montserrat", sans-serif;
+    
+    margin-top:-10 px;
+}
